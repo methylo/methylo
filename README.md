@@ -46,14 +46,6 @@ with 코워크, 옵시디언, 헤르메스 에이전트, LLM 위키
 
 ## 어떤 스킬이 있나요
 
-### 대학 수업·과제
-
-| 스킬 | 하는 일 |
-| --- | --- |
-| [report-evidence](https://github.com/methylo/report-evidence) | 과제 안내와 읽기자료에서 원문 근거를 뽑아 레포트를 끝까지 쓰는 대학생용 스킬 |
-| [paper-practice](https://github.com/methylo/paper-practice) | 논문 초보자가 5,000자 연습 논문을 8단계로 완주하는 수업·워크숍용 스킬 |
-| [write-column-faculty](https://github.com/methylo/write-column-faculty) | 학보·소식지·신문 칼럼을 초안부터 제출 전 점검까지 쓰는 교수용 스킬 |
-
 ### 글쓰기·원고 고치기
 
 | 스킬 | 하는 일 |
@@ -77,6 +69,14 @@ with 코워크, 옵시디언, 헤르메스 에이전트, LLM 위키
 | [question-router](https://github.com/methylo/question-router) | 업무를 다섯 유형으로 나누고 먼저 확인할 것을 되묻는 업무 질문 스킬 |
 | [business-planning-skills](https://github.com/methylo/business-planning-skills) | 사업계획서 조사·본문 작성·피치덱 제작을 잇는 스킬 모음 |
 | [job-prep-assistant](https://github.com/methylo/job-prep-assistant) | 채용공고 분석부터 면접 준비·지원 현황 관리까지 돕는 취업 준비 스킬 |
+
+### 대학 수업·과제·교수 칼럼
+
+| 스킬 | 하는 일 |
+| --- | --- |
+| [report-evidence](https://github.com/methylo/report-evidence) | 과제 안내와 읽기자료에서 원문 근거를 뽑아 레포트를 끝까지 쓰는 대학생용 스킬 |
+| [paper-practice](https://github.com/methylo/paper-practice) | 논문 초보자가 5,000자 연습 논문을 8단계로 완주하는 수업·워크숍용 스킬 |
+| [write-column-faculty](https://github.com/methylo/write-column-faculty) | 학보·소식지·신문 칼럼을 초안부터 제출 전 점검까지 쓰는 교수용 스킬 |
 
 ### 한꺼번에 받기·강의 자료
 
